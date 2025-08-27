@@ -1,0 +1,21 @@
+{
+  "name": "@keygate/vite-icp",
+  "version": "1.0.2",
+  "description": "Vite plugin for ICP.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "package": "npm run build && npm publish --access public --provenance false"
+  },
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
